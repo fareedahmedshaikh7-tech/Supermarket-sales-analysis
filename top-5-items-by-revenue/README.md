@@ -39,4 +39,8 @@ Pandas (Data Cleaning & Aggregation)
 
 NumPy (Revenue Calculation)
 
+
 Matplotlib (Visualization)
+
+
+Note: Supermarket sales data is fake.
